@@ -1,0 +1,10 @@
+package com.ebank.auth.dto;
+
+public record TokenResponse(String accessToken, String tokenType, long expiresIn, String refreshToken,
+                            long refreshExpiresIn, UserResponse user) {
+
+    @Override
+    public String toString() {
+        return "TokenResponse[user=" + (user == null ? null : user.id()) + "]";
+    }
+}
